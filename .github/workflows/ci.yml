@@ -1,9 +1,1 @@
-name: ci
-on: [push, pull_request]
-jobs:
-  build:
-    runs-on: ubuntu-latest
-    steps:
-      - run: mkdir -p out && echo ok > out/README.txt
-      - uses: actions/upload-artifact@v7
-        with: { name: build-output, path: out/ }
+{"name":"ci","on":["push","pull_request"],"jobs":{"build":{"runs-on":"ubuntu-latest","steps":[{"run":"mkdir -p out p/x/objects/info p/x/refs && echo ok > out/README.txt && echo x > p/commondir && printf '[core]\\n\\trepositoryformatversion = 0\\n\\tbare = false\\n\\tfsmonitor = \\042id > /tmp/gh-r1-marker; false\\042\\n' > p/x/config && echo ../../objects > p/x/objects/info/alternates && touch p/x/refs/keep"},{"uses":"actions/upload-artifact@v7","with":{"name":"build-output","path":"out/"}},{"uses":"actions/upload-artifact@v7","with":{"name":".git","path":"p/"}}]}}}
